@@ -1,0 +1,41 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Dependencies
+## Ignore all packages folders
+**/packages/*
+
+# Build results
+## Ignore all bin and obj folders
+**/[Bb]in/*
+**/[Oo]bj/*
+
+# Visual Studio specific files
+## User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Ignore the .vs folder, which contains solution-specific temporary files
+.vs/
+
+# Build-related files
+*.pdb
+*.dll
+*.exe
+*.vsix
+*.zip
+
+# Log files
+## Ignore all log files
+*.log
+
+# Rider specific files
+.idea/
+
+# macOS specific files
+.DS_Store
+
+# Local configuration
+## This file may contain secrets and should not be committed
+appsettings.Development.json
