@@ -13,6 +13,7 @@ namespace PhotoAnalyzer
         public PhotoAnalyzer(IProcessService processService, ILogger<PhotoAnalyzer> logger)
         {
             InitializeComponent();
+
             _processService = processService;
             _logger = logger;
             _logger.LogInformation("PhotoAnalyzer form initialized.");
